@@ -3,7 +3,7 @@ function convertir() {
 
     let taux = 77600;
 
-    let bitcoin = euro * taux;
+    let bitcoin = euro / taux;
 
     document.getElementById("resultat").textContent =
         euro + " € = " + bitcoin + " BTC ";
